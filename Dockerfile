@@ -1,5 +1,5 @@
 FROM node:24-bookworm-slim AS node
-FROM php:8.5-fpm-bookworm
+FROM php:8.6-fpm-bookworm
 
 # Arguments defined in docker-compose.yml
 ARG user=app
